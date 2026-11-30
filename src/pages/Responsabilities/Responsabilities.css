@@ -1,0 +1,157 @@
+
+.responsibilities {
+    width: 100%;
+    padding: 24px 20px;
+    background: #f1f7fa;
+    color: #18364c;
+}
+
+/* Heading */
+
+.responsibilities-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.responsibilities-title-icon {
+    background: #dff2f0;
+    color: #319d9d;
+    padding: 13px;
+    border-radius: 14px;
+}
+
+.responsibilities-heading h1 {
+    font-size: 25px;
+    margin: 0 0 4px;
+}
+
+.responsibilities-heading p {
+    color: #748596;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Introduction */
+
+.responsibilities-intro {
+    margin-bottom: 25px;
+}
+
+.responsibilities-intro h2 {
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+.responsibilities-intro p {
+    color: #748596;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Cards */
+
+.responsibilities-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.responsibility-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: white;
+    padding: 19px 16px;
+    border: 1px solid #e1e9ed;
+    border-radius: 17px;
+}
+
+.responsibility-icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    background: #e5f4f3;
+    color: #319d9d;
+    border-radius: 12px;
+}
+
+.responsibility-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.responsibility-number {
+    font-size: 11px;
+    font-weight: 700;
+    color: #319d9d;
+    letter-spacing: 0.8px;
+}
+
+.responsibility-content h3 {
+    font-size: 16px;
+    margin: 5px 0 3px;
+}
+
+.responsibility-translation {
+    display: block;
+    font-size: 13px;
+    color: #319d9d;
+    margin-bottom: 10px;
+}
+
+.responsibility-content p {
+    color: #748596;
+    font-size: 14px;
+    line-height: 1.55;
+    margin: 0 0 9px;
+}
+
+.responsibility-content .responsibility-spanish {
+    padding-top: 9px;
+    border-top: 1px solid #edf1f3;
+    margin-bottom: 0;
+}
+
+/* Important */
+
+.responsibilities-important {
+    margin-top: 24px;
+    padding: 19px;
+    background: #ddf2f0;
+    border: 1px solid #c5e8e5;
+    border-radius: 16px;
+}
+
+.responsibilities-important h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+}
+
+.responsibilities-important p {
+    margin: 0;
+    color: #527477;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Responsive */
+
+@media (min-width: 768px) {
+    .responsibilities {
+        padding: 32px;
+    }
+
+    .responsibilities-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .responsibilities-heading h1 {
+        font-size: 29px;
+    }
+}

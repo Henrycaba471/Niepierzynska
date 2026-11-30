@@ -1,0 +1,71 @@
+.announcements {
+    width: 100%;
+}
+
+.announcements-coming-soon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background: #ffffff;
+    border: 1px solid #e1e9ed;
+    border-radius: 20px;
+
+    padding: 55px 25px;
+    margin-top: 20px;
+}
+
+.announcements-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 75px;
+    height: 75px;
+
+    background: #e5f4f3;
+    color: #319d9d;
+
+    border-radius: 22px;
+    margin-bottom: 25px;
+}
+
+.coming-soon-label {
+    color: #319d9d;
+    background: #e5f4f3;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    padding: 7px 13px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.announcements-coming-soon h2 {
+    color: #18364c;
+    font-size: 24px;
+    margin: 0 0 12px;
+}
+
+.announcements-coming-soon p {
+    color: #84949e;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 300px;
+    margin: 0;
+}
+
+.announcements-status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #84949e;
+    font-size: 12px;
+
+    margin-top: 25px;
+}

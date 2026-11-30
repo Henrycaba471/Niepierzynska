@@ -1,0 +1,282 @@
+
+.home-container {
+  width: 100%;
+  background: #F4F6F8;
+  color: #18324B;
+}
+
+/* HERO */
+
+.hero-section {
+  min-height: 440px;
+  padding: 55px 5% 35px;
+  position: relative;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(15, 48, 77, 0.90),
+      rgba(15, 48, 77, 0.20)
+    ),
+    url("/images/hero.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-label {
+  color: #48D1D1;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero-content h2 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.08;
+  margin: 20px 0;
+  color: #D5E2EC;
+}
+
+.hero-description {
+  color: #E1EAF1;
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 460px;
+}
+
+.accommodation-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  background: white;
+  color: #18324B;
+  border-radius: 14px;
+  padding: 18px 25px;
+
+  width: fit-content;
+  max-width: 100%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.accommodation-icon {
+  width: 55px;
+  height: 55px;
+  background: #E8F3F4;
+  color: #2C7A7B;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+.accommodation-card h3 {
+  font-size: 19px;
+  margin: 0 0 6px;
+}
+
+.accommodation-card span {
+  color: #2C7A7B;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* SERVICES */
+
+.services-section {
+  padding: 45px 4%;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.section-heading p {
+  color: #64748B;
+  margin: 0;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.service-card {
+  min-height: 130px;
+  background: white;
+  border: 1px solid #E1E8EF;
+  border-radius: 14px;
+  padding: 22px;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  color: #18324B;
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-3px);
+  border-color: #2C7A7B;
+  box-shadow: 0 8px 20px rgba(24,50,75,0.08);
+}
+
+.service-icon {
+  flex-shrink: 0;
+  color: #2196A6;
+}
+
+.service-content {
+  flex: 1;
+}
+
+.service-content h3 {
+  font-size: 17px;
+  margin: 0 0 7px;
+}
+
+.service-content p {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+}
+
+.service-arrow {
+  flex-shrink: 0;
+  color: #2C7A7B;
+}
+
+/* IMPORTANT INFORMATION */
+
+.important-card {
+  margin: 0 4% 40px;
+  padding: 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  background: #DDF3F4;
+  border: 1px solid #B9E4E7;
+  border-radius: 14px;
+  color: #2196A6;
+}
+
+.important-card h3 {
+  color: #18324B;
+  margin: 0 0 8px;
+}
+
+.important-card p {
+  color: #36546B;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* FOOTER */
+
+.home-footer {
+  background: #18324B;
+  color: white;
+  padding: 35px 5%;
+  text-align: center;
+}
+
+.home-footer strong {
+  font-size: 22px;
+}
+
+.home-footer p {
+  color: #D5E2EC;
+  font-size: 14px;
+}
+
+.home-footer span {
+  display: block;
+  color: #AFC6D8;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+/* MOBILE FIRST ADJUSTMENTS */
+
+@media (max-width: 600px) {
+
+  .hero-section {
+    min-height: 390px;
+    padding: 35px 20px 25px;
+  }
+
+  .hero-label {
+    font-size: 11px;
+  }
+
+  .hero-content h2 {
+    font-size: 37px;
+    max-width: 400px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .accommodation-card {
+    padding: 15px;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .accommodation-card h3 {
+    font-size: 16px;
+  }
+
+  .services-section {
+    padding: 32px 16px;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .service-card {
+    min-height: 105px;
+    padding: 18px;
+  }
+
+  .important-card {
+    margin: 0 16px 30px;
+    padding: 18px;
+    align-items: flex-start;
+  }
+
+  .important-card p {
+    line-height: 1.5;
+  }
+
+  .home-footer {
+    padding: 30px 16px;
+  }
+}

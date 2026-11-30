@@ -1,0 +1,179 @@
+
+.house-rules {
+    width: 100%;
+    padding: 24px 20px;
+    background: #f1f7fa;
+    color: #18364c;
+}
+
+/* Heading */
+
+.rules-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.rules-title-icon {
+    background: #dff2f0;
+    color: #319d9d;
+    padding: 13px;
+    border-radius: 14px;
+}
+
+.rules-heading h1 {
+    font-size: 25px;
+    margin: 0 0 4px;
+}
+
+.rules-heading p {
+    color: #748596;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Introduction */
+
+.rules-intro {
+    margin-bottom: 25px;
+}
+
+.rules-intro h2 {
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+.rules-intro p {
+    color: #748596;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Rule cards */
+
+.rules-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.rule-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: white;
+    padding: 19px 16px;
+    border: 1px solid #e1e9ed;
+    border-radius: 17px;
+}
+
+.rule-icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    background: #e5f4f3;
+    color: #319d9d;
+    border-radius: 12px;
+}
+
+.rule-content {
+    flex: 1;
+}
+
+.rule-number {
+    font-size: 11px;
+    font-weight: 700;
+    color: #319d9d;
+    letter-spacing: 0.8px;
+}
+
+.rule-content h3 {
+    font-size: 16px;
+    margin: 5px 0 7px;
+}
+
+.rule-content p {
+    color: #748596;
+    font-size: 14px;
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* Important information */
+
+.rules-important {
+    margin-top: 24px;
+    padding: 19px;
+    background: #ddf2f0;
+    border: 1px solid #c5e8e5;
+    border-radius: 16px;
+}
+
+.rules-important h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+}
+
+.rules-important p {
+    margin: 0;
+    color: #527477;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Bottom navigation */
+
+.rules-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #dce7eb;
+}
+
+.rules-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #319d9d;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.rules-nav-link span {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.rules-nav-link small {
+    font-size: 10px;
+    color: #84949e;
+    letter-spacing: 0.7px;
+}
+
+.rules-nav-link.next {
+    text-align: right;
+}
+
+/* Larger screens */
+
+@media (min-width: 768px) {
+    .house-rules {
+        padding: 32px;
+    }
+
+    .rules-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .rules-heading h1 {
+        font-size: 29px;
+    }
+}
