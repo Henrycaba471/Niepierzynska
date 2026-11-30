@@ -7,7 +7,7 @@ import Home from "./pages/Home/Home";
 import HouseRules from "./pages/Rules/Rules";
 import Responsibilities from "./pages/Responsabilities/Responsabilities";
 import ScheduleHouse from "./pages/Schedule/Schedule";
-import AnnouncementsHouse from "./pages/Announcements/announcements";
+import AnnouncementsHouse from "./pages/Announcements/Announcements";
 
 function App() {
   return (
