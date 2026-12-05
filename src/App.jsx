@@ -8,6 +8,7 @@ import HouseRules from "./pages/Rules/Rules";
 import Responsibilities from "./pages/Responsabilities/Responsabilities";
 import ScheduleHouse from "./pages/Schedule/Schedule";
 import AnnouncementsHouse from "./pages/Announcements/Announcements";
+import Accommodation from "./pages/Residentes/Residentes";
 
 function App() {
   return (
@@ -20,6 +21,8 @@ function App() {
         <Route path="/house-responsibilities" element={<Responsibilities />} />
         <Route path="/house-schedule" element={<ScheduleHouse />} />
         <Route path="/house-announcements" element={<AnnouncementsHouse />} />
+        <Route path="/house-residentes" element={<Accommodation />} />
+
       </Routes>
 
       <Footer />

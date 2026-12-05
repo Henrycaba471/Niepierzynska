@@ -1,0 +1,289 @@
+
+.accommodation {
+    width: 100%;
+    color: #18364c;
+}
+
+.accommodation-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.accommodation-title-icon {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5f4f3;
+    color: #319d9d;
+    border-radius: 17px;
+}
+
+.accommodation-label {
+    color: #319d9d;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.accommodation-header h2 {
+    font-size: 25px;
+    margin: 4px 0;
+}
+
+.accommodation-header p {
+    color: #84949e;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* FLOOR */
+
+.floor-section {
+    margin-bottom: 35px;
+}
+
+.floor-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px;
+    background: #e5f4f3;
+    color: #319d9d;
+    border-radius: 13px;
+    margin-bottom: 20px;
+}
+
+.floor-heading h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.floor-heading span {
+    margin-left: auto;
+    font-size: 12px;
+}
+
+/* ROOMS */
+
+.rooms-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+.room-section {
+    min-width: 0;
+}
+
+.room-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 13px;
+}
+
+.room-heading-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border: 1px solid #e1e9ed;
+    border-radius: 12px;
+    color: #319d9d;
+}
+
+.room-heading h3 {
+    font-size: 15px;
+    margin: 0;
+}
+
+.room-heading span {
+    color: #84949e;
+    font-size: 11px;
+}
+
+.room-count {
+    margin-left: auto;
+    white-space: nowrap;
+}
+
+/* RESIDENTS */
+
+.residents-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.resident-card {
+    background: #ffffff;
+    border: 1px solid #e1e9ed;
+    border-radius: 17px;
+    padding: 17px;
+    transition: border-color 0.2s ease;
+}
+
+.resident-card:hover {
+    border-color: #b7dddd;
+}
+
+.resident-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.resident-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    background: #e5f4f3;
+    color: #319d9d;
+    border-radius: 13px;
+}
+
+.resident-name {
+    min-width: 0;
+}
+
+.resident-name h4 {
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 0 0 4px;
+    overflow-wrap: anywhere;
+}
+
+.resident-name span {
+    color: #84949e;
+    font-size: 11px;
+}
+
+/* DETAILS */
+
+.resident-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 10px;
+    padding-top: 15px;
+    border-top: 1px solid #edf2f4;
+}
+
+.resident-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    min-width: 0;
+    color: #319d9d;
+}
+
+.resident-detail svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.resident-detail div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.resident-detail small {
+    color: #84949e;
+    font-size: 10px;
+}
+
+.resident-detail span {
+    color: #18364c;
+    font-size: 12px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.days-detail {
+    grid-column: 1 / -1;
+}
+
+/* VACANT BED */
+
+.vacant-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f9fcfd;
+    border-style: dashed;
+}
+
+.vacant-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    background: #edf2f4;
+    color: #84949e;
+    border-radius: 13px;
+}
+
+.vacant-card h4 {
+    margin: 0 0 4px;
+    font-size: 14px;
+    color: #18364c;
+}
+
+.vacant-card span {
+    color: #84949e;
+    font-size: 11px;
+}
+
+.vacant-badge {
+    margin-left: auto;
+    padding: 6px 9px;
+    background: #edf2f4;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+/* FOOTNOTE */
+
+.accommodation-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 15px;
+    margin-top: 25px;
+    background: #e5f4f3;
+    color: #319d9d;
+    border-radius: 13px;
+}
+
+.accommodation-note p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* DESKTOP */
+
+@media (min-width: 900px) {
+    .rooms-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        gap: 30px;
+    }
+
+    .resident-card {
+        padding: 20px;
+    }
+}

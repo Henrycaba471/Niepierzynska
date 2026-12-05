@@ -35,6 +35,12 @@ const services = [
     description: "House updates",
     icon: Megaphone,
     link: "/house-announcements"
+  },
+  {
+    title: "Reidentes",
+    description: "House residentes",
+    icon: Megaphone,
+    link: "/house-residentes"
   }
 ];
 
