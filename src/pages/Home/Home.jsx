@@ -6,7 +6,8 @@ import {
   Megaphone,
   ArrowRight,
   Info,
-  House
+  House,
+  Users
 } from "lucide-react";
 
 import "./Home.css";
@@ -39,7 +40,7 @@ const services = [
   {
     title: "Reidentes",
     description: "House residentes",
-    icon: Megaphone,
+    icon: Users,
     link: "/house-residentes"
   }
 ];
