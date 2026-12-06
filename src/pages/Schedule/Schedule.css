@@ -1,71 +1,223 @@
+
 .schedule {
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
 }
 
-.schedule-coming-soon {
+.schedule-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.schedule-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5f5f7;
+    color: #1596a5;
+    border-radius: 14px;
+    flex-shrink: 0;
+}
+
+.schedule-header h2 {
+    color: #183b56;
+    font-size: 22px;
+    margin: 0 0 5px;
+}
+
+.schedule-header p {
+    color: #718096;
+    font-size: 14px;
+    margin: 0;
+}
+
+.schedule-month {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px;
+    background: #eaf6f8;
+    color: #167f8c;
+    border-radius: 14px;
+}
+
+.schedule-month h3 {
+    margin: 0;
+    font-size: 17px;
+    color: #183b56;
+}
+
+.schedule-month span {
+    margin-left: auto;
+    font-size: 12px;
+    color: #718096;
+}
+
+.cleaning-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.cleaning-card {
+    background: white;
+    border: 1px solid #e5edf2;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.cleaning-card-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px;
+    background: #f7fbfc;
+    border-bottom: 1px solid #e5edf2;
+}
+
+.cleaning-date {
+    min-width: 65px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    text-align: center;
-
-    background: #ffffff;
-    border: 1px solid #e1e9ed;
-    border-radius: 20px;
-
-    padding: 55px 25px;
-    margin-top: 20px;
+    padding: 10px 6px;
+    background: #e5f5f7;
+    border-radius: 12px;
+    color: #168b99;
 }
 
-.schedule-icon {
+.cleaning-date span {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.cleaning-date strong {
+    font-size: 25px;
+    line-height: 1.3;
+}
+
+.cleaning-date small {
+    font-size: 11px;
+}
+
+.cleaning-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.cleaning-floor {
     display: flex;
     align-items: center;
-    justify-content: center;
-
-    width: 75px;
-    height: 75px;
-
-    background: #e5f4f3;
-    color: #319d9d;
-
-    border-radius: 22px;
-    margin-bottom: 25px;
+    gap: 5px;
+    font-size: 12px;
+    color: #718096;
 }
 
-.coming-soon-label {
-    color: #319d9d;
-    background: #e5f4f3;
+.cleaning-card-info h3 {
+    margin: 0;
+    color: #183b56;
+    font-size: 17px;
+}
 
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-
-    padding: 7px 13px;
+.cleaning-group-label {
+    width: fit-content;
+    padding: 4px 9px;
     border-radius: 20px;
-    margin-bottom: 15px;
+    background: #e5f5f7;
+    color: #168b99;
+    font-size: 11px;
+    font-weight: 600;
 }
 
-.schedule-coming-soon h2 {
-    color: #18364c;
-    font-size: 24px;
-    margin: 0 0 12px;
+.cleaning-card-body {
+    padding: 18px;
 }
 
-.schedule-coming-soon p {
-    color: #84949e;
-    font-size: 14px;
-    line-height: 1.7;
-    max-width: 300px;
+.cleaning-members-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #183b56;
+    margin-bottom: 14px;
+}
+
+.cleaning-members-title span {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.cleaning-members-title small {
+    margin-left: auto;
+    color: #718096;
+    font-size: 11px;
+}
+
+.cleaning-members {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cleaning-member {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #526579;
+    font-size: 13px;
+}
+
+.cleaning-member svg {
+    color: #1596a5;
+    flex-shrink: 0;
+}
+
+.schedule-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background: #f0f8fa;
+    border: 1px solid #dceef1;
+    border-radius: 14px;
+    color: #168b99;
+}
+
+.schedule-note svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.schedule-note strong {
+    display: block;
+    color: #183b56;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.schedule-note p {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
     margin: 0;
 }
 
-.schedule-status {
-    display: flex;
-    align-items: center;
-    gap: 7px;
+@media (max-width: 700px) {
+    .cleaning-groups {
+        grid-template-columns: 1fr;
+    }
 
-    color: #84949e;
-    font-size: 12px;
+    .schedule-month {
+        flex-wrap: wrap;
+    }
 
-    margin-top: 25px;
+    .schedule-month span {
+        font-size: 11px;
+    }
 }
