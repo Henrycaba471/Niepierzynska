@@ -13,108 +13,97 @@ import "./Residentes.css";
 
 const accommodation = [
     {
-        floor: "Piso 0",
+        floor: "Ground Floor",
         rooms: [
             {
-                name: "Habitación 1",
-                subtitle: "Habitación grande",
+                name: "Room 1",
+                subtitle: "Large Room",
                 residents: [
                     {
-                        id: "60138872",
+                        id: "60138***",
                         name: "Andres Felipe Cotacio",
-                        whatsapp: "48 504623934",
                         warehouse: "DC3",
-                        daysOff: "Lunes - Martes"
+                        daysOff: "Monday - Tuesday"
                     },
                     {
-                        id: "60146445",
+                        id: "60146***",
                         name: "Erick David Cotacio",
-                        whatsapp: "57 3124400100",
                         warehouse: "ECE",
-                        daysOff: "Lunes - Martes"
+                        daysOff: "Monday - Tuesday"
                     },
                     {
                         name: "Oscar",
-                        whatsapp: "57 3227076069",
                         warehouse: "—",
-                        daysOff: "Pendiente"
+                        daysOff: "Pending"
                     },
                     {
-                        id: "60138919",
+                        id: "60138***",
                         name: "Puneet Puneet",
-                        whatsapp: "48 720897568",
                         warehouse: "DC3",
-                        daysOff: "Domingo - Lunes"
+                        daysOff: "Sunday - Monday"
                     },
                     {
-                        id: "60138911",
+                        id: "60138***",
                         name: "Abhimanyu Abhimanyu",
-                        whatsapp: "48 720897834",
                         warehouse: "DC3",
-                        daysOff: "Viernes - Sábado"
+                        daysOff: "Friday - Saturday"
                     },
                     {
-                        id: "60142335",
+                        id: "60142***",
                         name: "Prathmesh Patil",
-                        whatsapp: "44 7442607952",
                         warehouse: "DC3",
-                        daysOff: "Lunes - Martes"
+                        daysOff: "Monday - Tuesday"
                     }
                 ]
             },
             {
-                name: "Habitación 2",
+                name: "Room 2",
                 residents: [
                     {
-                        id: "60133312",
+                        id: "60133***",
                         name: "Henry Canizares",
-                        whatsapp: "48 883167738",
+                        Note: "Lider de alojamiento",
                         warehouse: "DC3",
-                        daysOff: "Domingo - Lunes"
+                        daysOff: "Sunday - Monday"
                     },
                     {
-                        id: "60138913",
+                        id: "60138***",
                         name: "Wilmer Andres Arciniegas",
-                        whatsapp: "57 3124347717",
                         warehouse: "DC3",
-                        daysOff: "Sábado - Domingo"
+                        daysOff: "Saturday - Sunday"
                     },
                     {
                         name: "Akshay Vivek",
-                        whatsapp: "48 504968756",
                         warehouse: "DC3",
-                        daysOff: "Pendiente"
+                        daysOff: "Pending"
                     }
                 ]
             }
         ]
     },
     {
-        floor: "Piso 1",
+        floor: "First Floor",
         rooms: [
             {
-                name: "Habitación 1",
+                name: "Room 1",
                 residents: [
                     {
-                        id: "60143235",
+                        id: "60143***",
                         name: "Camilo Andres Suarez",
-                        whatsapp: "57 3006952004",
                         warehouse: "ECE",
-                        daysOff: "Sábado - Domingo"
+                        daysOff: "Saturday - Sunday"
                     },
                     {
-                        id: "60139437",
+                        id: "60139***",
                         name: "Dilan Steven Basto",
-                        whatsapp: "57 3206061762",
                         warehouse: "DC3",
-                        daysOff: "Martes - Miércoles"
+                        daysOff: "Tuesday - Wednesday"
                     },
                     {
-                        id: "60144635",
+                        id: "60144***",
                         name: "Kevin Deniel Ortiz",
-                        whatsapp: "57 3206061762",
                         warehouse: "ECE",
-                        daysOff: "Viernes - Sábado"
+                        daysOff: "Friday - Saturday"
                     },
                     {
                         vacant: true
@@ -122,49 +111,44 @@ const accommodation = [
                 ]
             },
             {
-                name: "Habitación 2",
-                subtitle: "De pareja",
+                name: "Room 2",
+                subtitle: "Couple's Room",
                 residents: [
                     {
-                        id: "60148386",
+                        id: "60148***",
                         name: "Julian Felipe Tovar",
-                        whatsapp: "57 3108082695",
                         warehouse: "ECE",
-                        daysOff: "Martes"
+                        daysOff: "Tuesday"
                     },
                     {
-                        id: "60148387",
+                        id: "60148***",
                         name: "Paula Alejandra Pinilla",
-                        whatsapp: "@Paula.pinilla05",
                         warehouse: "ECE",
-                        daysOff: "Martes"
+                        daysOff: "Tuesday"
                     }
                 ]
             },
             {
-                name: "Habitación 3",
-                subtitle: "Solo mujeres",
+                name: "Room 3",
+                subtitle: "Women Only",
                 residents: [
                     {
-                        id: "60145996",
+                        id: "60145***",
                         name: "Gina Paola Watts",
-                        whatsapp: "@ginawatts_18",
                         warehouse: "LOGICOR",
-                        daysOff: "Pendiente"
+                        daysOff: "Pending"
                     },
                     {
-                        id: "60131131",
+                        id: "60131***",
                         name: "Andreia Dos Oliveira",
-                        whatsapp: "48 797675539",
                         warehouse: "DC3",
-                        daysOff: "Domingo - Lunes"
+                        daysOff: "Sunday - Monday"
                     },
                     {
-                        id: "60145753",
+                        id: "60145***",
                         name: "Zurilma Daniela Diaz",
-                        whatsapp: "57 3135163050",
                         warehouse: "LOGICOR",
-                        daysOff: "Pendiente"
+                        daysOff: "Pending"
                     },
                     {
                         vacant: true
@@ -184,11 +168,11 @@ function ResidentCard({ resident }) {
                 </div>
 
                 <div>
-                    <h4>Cama libre</h4>
-                    <span>Disponible</span>
+                    <h4>Available Bed</h4>
+                    <span>Available</span>
                 </div>
 
-                <span className="vacant-badge">Vacante</span>
+                <span className="vacant-badge">Vacant</span>
             </div>
         );
     }
@@ -204,7 +188,7 @@ function ResidentCard({ resident }) {
                 <div className="resident-name">
                     <h4>{resident.name}</h4>
                     <span>
-                        ID: {resident.id || "No registrado"}
+                        ID: {resident.id || "Not registered"}
                     </span>
                 </div>
             </div>
@@ -212,17 +196,9 @@ function ResidentCard({ resident }) {
             <div className="resident-details">
 
                 <div className="resident-detail">
-                    <Phone size={16} />
-                    <div>
-                        <small>WhatsApp</small>
-                        <span>{resident.whatsapp}</span>
-                    </div>
-                </div>
-
-                <div className="resident-detail">
                     <BriefcaseBusiness size={16} />
                     <div>
-                        <small>Bodega</small>
+                        <small>Warehouse</small>
                         <span>{resident.warehouse}</span>
                     </div>
                 </div>
@@ -230,7 +206,7 @@ function ResidentCard({ resident }) {
                 <div className="resident-detail days-detail">
                     <CalendarDays size={16} />
                     <div>
-                        <small>Días de descanso</small>
+                        <small>Days Off</small>
                         <span>{resident.daysOff}</span>
                     </div>
                 </div>
@@ -256,7 +232,7 @@ function Accommodation() {
                 </div>
             </header>
 
-            {accommodation.map((floor, floorIndex) => (
+            {accommodation.map((floor) => (
                 <section
                     className="floor-section"
                     key={floor.floor}
@@ -267,12 +243,12 @@ function Accommodation() {
                         <h3>{floor.floor}</h3>
 
                         <span>
-                            {floor.rooms.length} habitaciones
+                            {floor.rooms.length} rooms
                         </span>
                     </div>
 
                     <div className="rooms-grid">
-                        {floor.rooms.map((room, roomIndex) => (
+                        {floor.rooms.map((room) => (
                             <section
                                 className="room-section"
                                 key={room.name}
@@ -292,7 +268,7 @@ function Accommodation() {
                                     <span className="room-count">
                                         {room.residents.filter(
                                             resident => !resident.vacant
-                                        ).length} residentes
+                                        ).length} residents
                                     </span>
                                 </header>
 
