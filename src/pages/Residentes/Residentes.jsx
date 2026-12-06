@@ -5,7 +5,9 @@ import {
     BriefcaseBusiness,
     CalendarDays,
     BadgeInfo,
-    BedDouble
+    BedDouble,
+    Clock
+    
 } from "lucide-react";
 import PageNavigation from "../../components/nav/nav";
 import "./Residentes.css";
@@ -31,6 +33,7 @@ const accommodation = [
                         daysOff: "Monday - Tuesday"
                     },
                     {
+                        id: "60244***",
                         name: "Oscar Castillo",
                         warehouse: "LOGICOR",
                         daysOff: "Pending"
@@ -72,7 +75,7 @@ const accommodation = [
                         daysOff: "Saturday - Sunday"
                     },
                     {
-                        name: "Akshay Vivek",
+                        name: "Akshay Vivek - On leaving 🔄️",
                         warehouse: "DC3",
                         daysOff: "On leaving"
                     }
