@@ -36,8 +36,8 @@ function AnnouncementsHouse() {
                     path: "/house-schedule"
                 }}
                 next={{
-                    name: "Home",
-                    path: "/"
+                    name: "Residentes",
+                    path: "/house-residentes"
                 }}
             />
 

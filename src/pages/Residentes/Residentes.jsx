@@ -2,13 +2,12 @@
 import {
     Building2,
     Users,
-    Phone,
     BriefcaseBusiness,
     CalendarDays,
     BadgeInfo,
     BedDouble
 } from "lucide-react";
-
+import PageNavigation from "../../components/nav/nav";
 import "./Residentes.css";
 
 const accommodation = [
@@ -292,7 +291,16 @@ function Accommodation() {
                     Please keep resident information updated.
                 </p>
             </div>
-
+            <PageNavigation
+                previous={{
+                    name: "Announcements",
+                    path: "/house-announcements"
+                }}
+                next={{
+                    name: "Home",
+                    path: "/"
+                }}
+            />
         </section>
     );
 }
