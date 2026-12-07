@@ -21,39 +21,39 @@ const accommodation = [
                 subtitle: "Large Room",
                 residents: [
                     {
-                        id: "60138***",
-                        name: "Andres Felipe Cotacio",
-                        warehouse: "DC3",
+                        id: "***",
+                        name: "Andres Felipe",
+                        warehouse: "***",
                         daysOff: "Monday - Tuesday"
                     },
                     {
-                        id: "60146***",
-                        name: "Erick David Cotacio",
-                        warehouse: "ECE",
+                        id: "***",
+                        name: "Erick",
+                        warehouse: "***",
                         daysOff: "Monday - Tuesday"
                     },
                     {
-                        id: "60244***",
-                        name: "Oscar Castillo",
-                        warehouse: "LOGICOR",
+                        id: "***",
+                        name: "Oscar",
+                        warehouse: "***",
                         daysOff: "Pending"
                     },
                     {
-                        id: "60138***",
-                        name: "Puneet Puneet",
-                        warehouse: "DC3",
+                        id: "***",
+                        name: "Puneet",
+                        warehouse: "***",
                         daysOff: "Sunday - Monday"
                     },
                     {
-                        id: "60138***",
-                        name: "Abhimanyu Abhimanyu",
-                        warehouse: "DC3",
+                        id: "***",
+                        name: "Abhimanyu",
+                        warehouse: "***",
                         daysOff: "Friday - Saturday"
                     },
                     {
-                        id: "60142***",
-                        name: "Prathmesh Patil",
-                        warehouse: "DC3",
+                        id: "***",
+                        name: "Prathmesh",
+                        warehouse: "***",
                         daysOff: "Monday - Tuesday"
                     }
                 ]
@@ -62,21 +62,21 @@ const accommodation = [
                 name: "Room 2",
                 residents: [
                     {
-                        id: "60133***",
-                        name: "Henry Canizares",
+                        id: "***",
+                        name: "Henry",
                         Note: "Lider de alojamiento",
-                        warehouse: "DC3",
+                        warehouse: "***",
                         daysOff: "Sunday - Monday"
                     },
                     {
-                        id: "60138***",
-                        name: "Wilmer Andres Arciniegas",
-                        warehouse: "DC3",
+                        id: "***",
+                        name: "Wilmer Andres",
+                        warehouse: "***",
                         daysOff: "Saturday - Sunday"
                     },
                     {
-                        name: "Akshay Vivek - On leaving 🔄️",
-                        warehouse: "DC3",
+                        name: "Akshay - On leaving 🔄️",
+                        warehouse: "***",
                         daysOff: "On leaving"
                     }
                 ]
@@ -90,21 +90,21 @@ const accommodation = [
                 name: "Room 1",
                 residents: [
                     {
-                        id: "60143***",
-                        name: "Camilo Andres Suarez",
-                        warehouse: "ECE",
+                        id: "***",
+                        name: "Camilo Andres",
+                        warehouse: "***",
                         daysOff: "Saturday - Sunday"
                     },
                     {
-                        id: "60139***",
-                        name: "Dilan Steven Basto",
-                        warehouse: "DC3",
+                        id: "***",
+                        name: "Dilan Steven",
+                        warehouse: "***",
                         daysOff: "Tuesday - Wednesday"
                     },
                     {
-                        id: "60144***",
-                        name: "Kevin Deniel Ortiz",
-                        warehouse: "ECE",
+                        id: "***",
+                        name: "Kevin Deniel",
+                        warehouse: "***",
                         daysOff: "Friday - Saturday"
                     },
                     {
@@ -117,15 +117,15 @@ const accommodation = [
                 subtitle: "Couple's Room",
                 residents: [
                     {
-                        id: "60148***",
-                        name: "Julian Felipe Tovar",
-                        warehouse: "ECE",
+                        id: "***",
+                        name: "Julian Felipe",
+                        warehouse: "***",
                         daysOff: "Tuesday"
                     },
                     {
-                        id: "60148***",
+                        id: "***",
                         name: "Paula Alejandra Pinilla",
-                        warehouse: "ECE",
+                        warehouse: "***",
                         daysOff: "Tuesday"
                     }
                 ]
@@ -135,21 +135,21 @@ const accommodation = [
                 subtitle: "Women Only",
                 residents: [
                     {
-                        id: "60145***",
-                        name: "Gina Paola Watts",
-                        warehouse: "LOGICOR",
+                        id: "***",
+                        name: "Gina Paola",
+                        warehouse: "***",
                         daysOff: "Jueves"
                     },
                     {
-                        id: "60131***",
-                        name: "Andreia Dos Oliveira",
-                        warehouse: "DC3",
+                        id: "***",
+                        name: "Andreia",
+                        warehouse: "***",
                         daysOff: "Sunday - Monday"
                     },
                     {
-                        id: "60145***",
-                        name: "Zurilma Daniela Diaz",
-                        warehouse: "LOGICOR",
+                        id: "***",
+                        name: "Zurilma Daniela",
+                        warehouse: "***",
                         daysOff: "Pending"
                     },
                     {
