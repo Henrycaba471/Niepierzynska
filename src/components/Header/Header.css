@@ -1,30 +1,39 @@
 .header {
   width: 100%;
-  min-height: 100px;
-  padding: 18px 4%;
-  background-color: #18324B;
-  color: white;
+  min-height: 88px;
+  padding: 16px 4%;
+  background: #0D1B2A;
+  color: #FFFFFF;
 
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 16px;
+
+  position: relative;
+  z-index: 100;
+  box-sizing: border-box;
 }
+
+/* BRAND */
 
 .header-brand {
   display: flex;
   align-items: center;
-  gap: 14px;
-  color: #D5E2EC;
+  gap: 13px;
+
+  color: #FFFFFF;
   text-decoration: none;
 }
 
 .header-logo {
-  width: 48px;
-  height: 48px;
-  background: white;
-  color: #18324B;
-  border-radius: 12px;
+  width: 46px;
+  height: 46px;
+
+  background: #153B50;
+  color: #52D6C7;
+  border: 1px solid #52D6C7;
+  border-radius: 11px;
 
   display: flex;
   align-items: center;
@@ -32,33 +41,154 @@
 }
 
 .brand-text h1 {
-  font-size: 22px;
   margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 .brand-text span {
   display: block;
-  font-size: 13px;
-  color: #D5E2EC;
   margin-top: 3px;
+  text-transform: uppercase;
+  color: #8FA9BC;
+  font-size: 11px;
+  letter-spacing: 1px;
 }
+
+/* LANGUAGE CONTAINER */
+
+.language-container {
+  position: relative;
+}
+
+/* LANGUAGE BUTTON */
 
 .language-button {
   display: flex;
   align-items: center;
-  gap: 7px;
+  justify-content: center;
+  gap: 9px;
 
-  padding: 11px 14px;
-  background: rgb(219, 221, 219);
-  color: #18324B;
+  padding: 10px 13px;
 
-  border: none;
+  background: #153B50;
+  color: #FFFFFF;
+
+  border: 1px solid #294052;
   border-radius: 9px;
-  font-weight: 700;
+
+  font-size: 13px;
+  font-weight: 600;
+
   cursor: pointer;
+  transition: 0.2s ease;
 }
 
-/* Mobile */
+.language-button:hover {
+  border-color: #52D6C7;
+  background: #1B465A;
+}
+
+.language-button .fi {
+  width: 21px;
+  height: 15px;
+  border-radius: 2px;
+}
+
+.language-label {
+  color: #D5E2EC;
+}
+
+.language-button svg {
+  color: #52D6C7;
+  transition: transform 0.2s ease;
+}
+
+.chevron-open {
+  transform: rotate(180deg);
+}
+
+/* DROPDOWN */
+
+.lista-banderas {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+
+  width: 165px;
+  padding: 6px;
+
+  background: #0D1B2A;
+  border: 1px solid #294052;
+  border-radius: 11px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+
+  animation: dropdownAnimation 0.18s ease;
+}
+
+.language-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 11px 10px;
+
+  background: transparent;
+  color: #D5E2EC;
+
+  border: none;
+  border-radius: 7px;
+
+  text-align: left;
+  font-size: 13px;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.language-option .fi {
+  width: 21px;
+  height: 15px;
+  border-radius: 2px;
+}
+
+.language-option:hover {
+  background: #153B50;
+}
+
+.language-option.active {
+  background: #153B50;
+  color: #52D6C7;
+}
+
+.language-option svg {
+  margin-left: auto;
+  color: #52D6C7;
+}
+
+/* ANIMATION */
+
+@keyframes dropdownAnimation {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE */
 
 @media (max-width: 480px) {
   .header {
@@ -72,47 +202,15 @@
   }
 
   .brand-text h1 {
-    font-size: 18px;
+    font-size: 19px;
   }
 
   .brand-text span {
-    font-size: 11px;
+    font-size: 10px;
   }
 
   .language-button {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding: 10px 14px;
-
-    background: rgb(219, 221, 219);
-    color: #18324B;
-
-    border: none;
-    border-radius: 9px;
-    font-weight: 600;
-    cursor: pointer;
+    padding: 9px 10px;
+    gap: 7px;
   }
-
-  .language-button .fi {
-    width: 20px;
-    height: 14px;
-    border-radius: 2px;
-  }
-
-}
-
-.lista-banderas{
-  position: absolute;
-  right: 25px;
-  width: 79px;
-  top: 58px;
-  z-index: 1000;
-  background-color: rgb(219, 221, 219);
-  padding: 10px 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  border-radius: 5px;
-  display: none;
 }

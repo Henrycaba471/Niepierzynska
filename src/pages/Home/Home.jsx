@@ -70,7 +70,7 @@ function Home() {
 
           <div>
             <h3>NIEPIERZYŃSKA 4</h3>
-            <span>CASA #2 · WROCŁAW</span>
+            <span>HOUSE #2 · WROCŁAW</span>
           </div>
         </div>
 

@@ -1,0 +1,126 @@
+
+.homa-footer {
+    background: #0D1B2A;
+    color: #FFFFFF;
+    padding: 32px 24px;
+    margin-top: 50px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+/* Brand */
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-logo {
+    width: 46px;
+    height: 46px;
+    border: 1px solid #52D6C7;
+    border-radius: 10px;
+
+    display: grid;
+    place-items: center;
+
+    color: #52D6C7;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.footer-brand-info h3 {
+    margin: 0;
+    font-size: 21px;
+    letter-spacing: 3px;
+}
+
+.footer-brand-info span {
+    display: block;
+    margin-top: 3px;
+    color: #8FA9BC;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* Description */
+
+.footer-description {
+    text-align: center;
+}
+
+.footer-description p {
+    margin: 0 0 7px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.footer-description span {
+    color: #8FA9BC;
+    font-size: 12px;
+}
+
+/* Divider */
+
+.footer-divider {
+    width: 100%;
+    max-width: 350px;
+    height: 1px;
+    background: #294052;
+}
+
+/* Author */
+
+.footer-author {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #52D6C7;
+}
+
+.footer-author div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.footer-author p {
+    margin: 0;
+    color: #8FA9BC;
+    font-size: 12px;
+}
+
+.footer-author strong {
+    color: #FFFFFF;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+.footer-author span {
+    color: #71899B;
+    font-size: 11px;
+}
+
+/* Desktop */
+
+@media (min-width: 768px) {
+    .homa-footer {
+        flex-direction: row;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding: 28px 32px;
+    }
+
+    .footer-divider {
+        display: none;
+    }
+
+    .footer-description {
+        text-align: left;
+    }
+}
