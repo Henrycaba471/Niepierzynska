@@ -75,9 +75,7 @@ const accommodation = [
                         daysOff: "Saturday - Sunday"
                     },
                     {
-                        name: "Akshay - On leaving 🔄️",
-                        warehouse: "***",
-                        daysOff: "On leaving"
+                        vacant: true
                     }
                 ]
             }
@@ -97,7 +95,7 @@ const accommodation = [
                     },
                     {
                         id: "***",
-                        name: "Dilan Steven",
+                        name: "Dilan Steven - On leaving 🔄️",
                         warehouse: "***",
                         daysOff: "Tuesday - Wednesday"
                     },
